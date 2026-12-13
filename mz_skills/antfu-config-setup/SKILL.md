@@ -33,6 +33,7 @@ description: "Configure a JavaScript/TypeScript project with @antfu/eslint-confi
 
    - 已有配置已使用 `@antfu/eslint-config` 时不改动，除非用户明确要求调整或同步；
    - 已有其它 flat config 或 `.eslintrc*` 时展示冲突并询问迁移方式，未获确认前不要删除或覆盖；
+   - 迁移旧规则时，一并保留相应的注释；
    - 不添加 Prettier 集成；`@antfu/eslint-config` 默认独立负责格式化规则；
    - React、Next.js、Svelte、UnoCSS、Astro、Solid 与 CSS/HTML 格式化器等可选能力，仅在用户明确需要时按官方文档加入；TypeScript 与 Vue 由预设自动检测。
 4. 仅在 `package.json` 缺少同名脚本时添加：
