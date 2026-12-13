@@ -51,6 +51,7 @@ description: "Configure a JavaScript/TypeScript project with @antfu/eslint-confi
 5. 处理 VS Code 文件嵌套配置：
    - 以本技能 `assets/vscode-file-nesting-settings.jsonc` 作为官方快照；
    - `.vscode/settings.json` 不存在时创建，并写入快照中的三个 `explorer.fileNesting.*` 配置；
+   - 询问用户是全量使用快照中的 `patterns` 还是按项目精简；
    - 文件已存在时只补齐缺失的设置和嵌套规则，保留无关设置与用户自定义的 `patterns` 键；键冲突时先询问，不静默覆盖；
 6. 验证并汇报：用对应包管理器执行 `lint` 脚本（或 `eslint .`），查看 diff 与 Git 状态，报告安装命令、新增或修改的文件、验证结果与仍需用户决定的冲突项。若 lint 因项目代码报错，如实报告，不要未经要求执行全仓库自动修复。
 
