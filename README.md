@@ -20,6 +20,7 @@
 ## Skills
 
 - `mz_skills/zbp-app-lint-template/`：将 `zbp-app-lint` 仓库中的 Z-BlogPHP 应用模板安装到用户指定的应用仓库目录；模板副本保存在该技能的 `assets/zbp-app-template/` 中。
+- `mz_skills/antfu-config-setup/`：为 JavaScript/TypeScript 项目配置 `@antfu/eslint-config` 的 ESLint flat config 与 `antfu/vscode-file-nesting-config` 的 VS Code 文件嵌套规则；文件嵌套官方快照保存在该技能的 `assets/vscode-file-nesting-settings.jsonc` 中。
 
 
 ```sh
