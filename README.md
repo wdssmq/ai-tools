@@ -1,10 +1,12 @@
 # AI Tools Library
 
-可复用的 GitHub Copilot / VS Code AI 工作流指令库。
+可复用的 GitHub Copilot / VS Code AI 工作流指令/技能库。
 
 ## 使用方式
 
 将 `.github/instructions/` 下的指令文件复制到目标仓库同一路径，或在 VS Code 中将本仓库作为包含该目录的工作区打开。指令会由 VS Code 根据其 front matter 自动发现和应用。
+
+对于封装为技能的指令，可以通过 `pnpm dlx skills add` 命令直接安装和管理，其他 AI 工具也可以用；
 
 ## 内容
 
