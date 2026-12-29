@@ -18,9 +18,9 @@
 
 ## Skills
 
+- `mz_skills/antfu-config-setup/`：为 JavaScript/TypeScript 项目配置 `@antfu/eslint-config` 的 ESLint flat config 与 `antfu/vscode-file-nesting-config` 的 VS Code 文件嵌套规则；文件嵌套官方快照保存在该技能的 `assets/vscode-file-nesting-settings.jsonc` 中。
 - `mz_skills/global-agent-constraints/`：将全局 Agent 约束安装或更新到用户级 VS Code 配置，并可选配置 CodeBuddy；约束模板保存在该技能的 `assets/global-agent-constraints.instructions.md` 中。
 - `mz_skills/zbp-app-lint-template/`：将 `zbp-app-lint` 仓库中的 Z-BlogPHP 应用模板安装到用户指定的应用仓库目录；模板副本保存在该技能的 `assets/zbp-app-template/` 中。
-- `mz_skills/antfu-config-setup/`：为 JavaScript/TypeScript 项目配置 `@antfu/eslint-config` 的 ESLint flat config 与 `antfu/vscode-file-nesting-config` 的 VS Code 文件嵌套规则；文件嵌套官方快照保存在该技能的 `assets/vscode-file-nesting-settings.jsonc` 中。
 
 
 ```sh
@@ -28,6 +28,7 @@
 pnpm dlx skills add wdssmq/ai-tools --list
 
 # 安装指定技能
+pnpm dlx skills add wdssmq/ai-tools --skill antfu-config-setup
 pnpm dlx skills add wdssmq/ai-tools --skill global-agent-constraints
 pnpm dlx skills add wdssmq/ai-tools --skill zbp-app-lint-template
 
